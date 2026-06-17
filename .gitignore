@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Backup and experimental branches
+src_BACKUP_170626/
+src_GNN/
+src_VAE/
+
+# Outdated scripts
+src/models/LSTM/OUTDATED/
+src/models/LSTM/main_obs_regulization.py
+src/models/LSTM/classes/FFNN_baseline.py
+
+# _old backups (kept locally, not on GitHub)
+*_old.py
+
+# Unused experiment configs
+experiments/02b_Esbjerg/2regions/
+experiments/02b_Esbjerg/4regions/
+experiments/02b_Esbjerg/15regions/config_ARX/
+experiments/02b_Esbjerg/15regions/config_validate_against_obs.py
+experiments/02b_Esbjerg/15regions/config_validate_agaisnt_obs.py
+experiments/02b_Esbjerg/15regions/plot_input_pdf.py
+
+# Data (large files — only samples are committed separately)
+data/
+
+# Results (full run archive — only sample committed separately)
+results/
+# but never commit plot images inside results
+plots/
+
+# Root-level logs, plots and summaries
+*.log
+*.svg
+*.xlsx
+*.png
+directory_listing_new.txt
+
+# Root-level plotting and analysis scripts (not part of the model)
+AnalyseIntervalSeeds.py
+BO_performance.py
+BoxPlots.py
+Create_summary.py
+LOGSUMMARYACROSSSEEDS.py
+PlotResultStatistics.py
+PlotResultStatistics_BO.py
+PlotResultStatistics_SingleRuns.py
+plotInputDataDist.py
+plotInputDataDist_2.py
+plotStormtracks.py
+plot_seq_sensi.py
+
+# Experiment station folders (only Esbjerg is published)
+experiments/0/
+experiments/03_Skagerrak/
+experiments/04_GrenaaHavn/
+experiments/05_HavneByen/
+experiments/06_Hornbaek/
+experiments/08_Korsoer/
+experiments/09_KoegeHavn/
+experiments/11a_Oresund_N/
+experiments/12_RoenneHavn/
+experiments/14_Landsort/
+experiments/15_Vedbaek/
+experiments/16_Gedser/
+experiments/17_Aabenraa/
+experiments/23_Sopot/
+
+# Experiment-level loose files
+experiments/Run_all_10_seeds.py
+experiments/config.py
+experiments/config_STANDARD.py
+experiments/dataset_compare_report.csv
+experiments/explore_sequences.pkl
+experiments/fft_components_*.csv
+
+# Unused utility scripts
+src/utils/external_tools/
+src/utils/plot_scripts/
+src/utils/summary_of_seed_experiment.py
+src/utils/model_functions/create_sequences.py
+src/utils/model_functions/create_sequences_binned_ARX.py
+src/utils/model_functions/create_sequences_binned_SARIMAX.py
+src/utils/model_functions/create_sequences_with_lag.py
+src/utils/model_functions/create_sequences_with_lag_CNN.py
+src/utils/model_functions/evaluate_quantiles.py
+src/utils/model_functions/hybrid_objective_function.py
+src/utils/model_functions/inspect_inputs_at_timestep.py
+src/utils/model_functions/load_observational_data.py
+src/utils/model_functions/load_variable_data_dynamic_harmonie.py
+src/utils/model_functions/logging_functions.py
+src/utils/model_functions/logging_functions_wQuantiles.py
+src/utils/model_functions/plot_loss_curves.py
+src/utils/model_functions/plot_peak_predictions.py
+src/utils/model_functions/plot_predictions_with_colored_actuals.py
+src/utils/model_functions/plot_predictions_with_peak_prob.py
+src/utils/model_functions/plot_zoomed_predictions.py
+
+# Claude Code session files
+.claude/
+
+# Excel temp files
+~$*
+
+# Editor/OS temp files
+*.tmp.*
+experiments/0/
+experiments/0

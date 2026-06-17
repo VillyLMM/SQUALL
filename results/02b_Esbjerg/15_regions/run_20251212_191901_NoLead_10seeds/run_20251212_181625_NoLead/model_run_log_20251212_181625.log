@@ -1,0 +1,148 @@
+User Inputs:
+Directory: D:\PhD\LSTM_StormSurge\results\02b_Esbjerg\15_regions\run_20251212_181625_NoLead
+Use Scaling: True
+Sequence Length: 67
+Hidden Size: 63
+Number of Layers: 3
+Number of Epochs: 62
+Batch Size: 939
+Included Years: [1961, 2018]
+Training Samples: 354714
+Validation Samples: 49664
+Test Samples: 100507
+Input Features: 33
+Peak Threshold: 90%
+Scaling Factor in Loss Func.: [1.22, 1, 1.22]
+Optimizer: Adam
+Learning Rate: 0.003897
+Epoch [1/62]  Train Loss: 0.026156  Val Loss: 0.012737
+Epoch [2/62]  Train Loss: 0.012216  Val Loss: 0.009055
+Epoch [3/62]  Train Loss: 0.009783  Val Loss: 0.008505
+Epoch [4/62]  Train Loss: 0.008585  Val Loss: 0.007490
+Epoch [5/62]  Train Loss: 0.007545  Val Loss: 0.006880
+Epoch [6/62]  Train Loss: 0.007172  Val Loss: 0.007302
+Epoch [7/62]  Train Loss: 0.007057  Val Loss: 0.006539
+Epoch [8/62]  Train Loss: 0.006772  Val Loss: 0.006390
+Epoch [9/62]  Train Loss: 0.006675  Val Loss: 0.006339
+Epoch [10/62]  Train Loss: 0.006487  Val Loss: 0.006648
+Epoch [11/62]  Train Loss: 0.006436  Val Loss: 0.006224
+Epoch [12/62]  Train Loss: 0.006299  Val Loss: 0.006246
+Epoch [13/62]  Train Loss: 0.006229  Val Loss: 0.006141
+Epoch [14/62]  Train Loss: 0.006120  Val Loss: 0.006624
+Epoch [15/62]  Train Loss: 0.006036  Val Loss: 0.005892
+Epoch [16/62]  Train Loss: 0.005941  Val Loss: 0.006347
+Epoch [17/62]  Train Loss: 0.005845  Val Loss: 0.006174
+Epoch [18/62]  Train Loss: 0.005810  Val Loss: 0.005585
+Epoch [19/62]  Train Loss: 0.005613  Val Loss: 0.005952
+Epoch [20/62]  Train Loss: 0.005533  Val Loss: 0.005684
+Epoch [21/62]  Train Loss: 0.005363  Val Loss: 0.005910
+Epoch [22/62]  Train Loss: 0.005373  Val Loss: 0.005345
+Epoch [23/62]  Train Loss: 0.005199  Val Loss: 0.005503
+Epoch [24/62]  Train Loss: 0.005154  Val Loss: 0.005460
+Epoch [25/62]  Train Loss: 0.005150  Val Loss: 0.005187
+Epoch [26/62]  Train Loss: 0.005053  Val Loss: 0.005240
+Epoch [27/62]  Train Loss: 0.005033  Val Loss: 0.005356
+Epoch [28/62]  Train Loss: 0.004963  Val Loss: 0.005593
+Epoch [29/62]  Train Loss: 0.004959  Val Loss: 0.005637
+Epoch [30/62]  Train Loss: 0.004926  Val Loss: 0.005549
+Epoch [31/62]  Train Loss: 0.004813  Val Loss: 0.005277
+Epoch [32/62]  Train Loss: 0.004827  Val Loss: 0.005630
+Epoch [33/62]  Train Loss: 0.004774  Val Loss: 0.005382
+Epoch [34/62]  Train Loss: 0.004750  Val Loss: 0.005152
+Epoch [35/62]  Train Loss: 0.004673  Val Loss: 0.005441
+Epoch [36/62]  Train Loss: 0.004688  Val Loss: 0.005308
+Epoch [37/62]  Train Loss: 0.004600  Val Loss: 0.005118
+Epoch [38/62]  Train Loss: 0.004666  Val Loss: 0.005486
+Epoch [39/62]  Train Loss: 0.004564  Val Loss: 0.005338
+Epoch [40/62]  Train Loss: 0.004486  Val Loss: 0.005412
+Epoch [41/62]  Train Loss: 0.004506  Val Loss: 0.005333
+Epoch [42/62]  Train Loss: 0.004496  Val Loss: 0.005498
+Epoch [43/62]  Train Loss: 0.004451  Val Loss: 0.005458
+Epoch [44/62]  Train Loss: 0.004363  Val Loss: 0.005356
+Epoch [45/62]  Train Loss: 0.004357  Val Loss: 0.005355
+Epoch [46/62]  Train Loss: 0.004300  Val Loss: 0.005668
+Epoch [47/62]  Train Loss: 0.004342  Val Loss: 0.005709
+Early stopping triggered at epoch 47. Best epoch was 37 with Val Loss = 0.005118
+Training completed in 388.96 seconds. Best Val Loss: 0.005118 at epoch 37.
+Model saved to D:\PhD\LSTM_StormSurge\results\02b_Esbjerg\15_regions\run_20251212_181625_NoLead\trained_lstm_model.pth
+
+Model Evaluation Metrics:
+MSE: 0.0052
+RMSE: 0.0723
+MAE: 0.0551
+RME_peak: 5.8205
+KGE: 0.9907
+R²: 0.9874
+
+Evaluation Metrics by Quantiles:
+90% Lows - MAE: 0.1100, RMSE: 0.1288, Bias: 0.1076
+Median - MAE: 0.0938, RMSE: 0.1127, Bias: 0.0878
+90% Peaks - MAE: 0.1195, RMSE: 0.1472, Bias: 0.1091
+
+Results for quantile 0.01 (i.e., 1th & 99th percentiles):
+  low_values:
+    MAE: 0.0823
+    RMSE: 0.1053
+    Bias: 0.0526
+    Variance: 0.0083
+  median_values:
+    MAE: 0.0545
+    RMSE: 0.0714
+    Bias: 0.0167
+    Variance: 0.0048
+  high_values:
+    MAE: 0.0821
+    RMSE: 0.1075
+    Bias: -0.0072
+    Variance: 0.0115
+
+Results for quantile 0.05 (i.e., 5th & 95th percentiles):
+  low_values:
+    MAE: 0.0638
+    RMSE: 0.0821
+    Bias: 0.0438
+    Variance: 0.0048
+  median_values:
+    MAE: 0.0537
+    RMSE: 0.0702
+    Bias: 0.0163
+    Variance: 0.0047
+  high_values:
+    MAE: 0.0721
+    RMSE: 0.0944
+    Bias: -0.0006
+    Variance: 0.0089
+
+Results for quantile 0.10 (i.e., 10th & 90th percentiles):
+  low_values:
+    MAE: 0.0578
+    RMSE: 0.0752
+    Bias: 0.0359
+    Variance: 0.0044
+  median_values:
+    MAE: 0.0533
+    RMSE: 0.0697
+    Bias: 0.0163
+    Variance: 0.0046
+  high_values:
+    MAE: 0.0670
+    RMSE: 0.0881
+    Bias: 0.0014
+    Variance: 0.0078
+
+Results for quantile 0.20 (i.e., 20th & 80th percentiles):
+  low_values:
+    MAE: 0.0543
+    RMSE: 0.0709
+    Bias: 0.0292
+    Variance: 0.0042
+  median_values:
+    MAE: 0.0533
+    RMSE: 0.0696
+    Bias: 0.0167
+    Variance: 0.0046
+  high_values:
+    MAE: 0.0613
+    RMSE: 0.0810
+    Bias: 0.0049
+    Variance: 0.0065
